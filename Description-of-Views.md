@@ -1,33 +1,46 @@
 # Logical View
 
 ***
-class diagram 
-![class diagram](https://user-images.githubusercontent.com/98707245/187045544-9725b8a8-0bc5-4d42-9fa1-9314a8d45134.png)
+
 State Diagram
-![state diagram](https://user-images.githubusercontent.com/98707245/187045559-61a9d36e-92f0-4035-85f3-8532735b5ecd.png)
+1. 
+* A signup page is opened and the user enters their credentials in the text fields
+* Click the signup button to send the credentials to firebase auth
+* Then receive an alert that the user signed up
+2.
+* A login page is opened then the user enters their credentials in the text fields
+* click the login button  to verify the user's credentials 
+* If credentials are correct the user will be logged other the user will re-enter login details
+3.
+* User opens the forgot password page and enters their email
+* Click the forgot password button to send the reset link 
+![state01](https://user-images.githubusercontent.com/98707245/188969589-03be9460-5f6e-4b7e-b21a-8f28bc94e615.png)
+
 
 
 # Development View
 
 ***
-Component diagram
+Component Diagram
+The Diagram below indicates the interaction of the login component, signup component, forgot password component, and firebase. Firebase handles all the requests required by components of the automatically
 ![component diagram](https://user-images.githubusercontent.com/98707245/187045599-894c2870-e5d0-4c39-81b2-caa00670edf5.png)
 
 # Process View
 
 ***
-Activity Diagram
-![activity diagram](https://user-images.githubusercontent.com/98707245/187045634-76b9cb36-81e5-47f6-bd4f-5ab7b9486a80.png)
 Sequence Diagram
+* The app captures login, signup, and forgot password credentials and the server sends a request to the firebase then notify the firebase notifies the server of the response which in turn notifies the user on the app
 ![sequence diagram](https://user-images.githubusercontent.com/98707245/187045658-2f29f5ab-4ede-4b39-8908-dd1d25f76fc5.png)
 
 # Physical View
 
 ***
  Deployment Diagram
+* The end-user performs functions by sending requests to firebase through HTTP requests.
 ![deployment diagram](https://user-images.githubusercontent.com/98707245/187045936-c79fb8ac-f0b4-4464-bc21-eb8fc8736ac2.png)
 
 
 # Scenarios
 Use Case Diagram
+* The end users are able to signup, log in, and reset their password
 ![use case diagram](https://user-images.githubusercontent.com/98707245/187045717-67c99e05-462c-40af-94eb-f2dcec239143.png)
