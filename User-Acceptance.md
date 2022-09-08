@@ -3,6 +3,8 @@
 * Given that I am a user, when setting a password for my account, I should be notified if the password is too short.
 * Given that I am a user, upon entering the the confirmation of my password, I should be notified if the passwords do not match.
 * Given that I am a user, when I create an account but my user details are already taken, then I should be prompted to enter new details to create an account.
+* Given that I am a user, upon successful account creation, I should be notified of successful account creation.
+* Given that I am a user, upon successful account creation, I should be granted access to the main body of the SwapShop application.
 
 ## Login
 * Given that I am a user, when I login to my account, then my details should be authenticated before the homepage is launched to view my data.
