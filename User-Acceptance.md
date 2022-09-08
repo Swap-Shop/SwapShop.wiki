@@ -5,6 +5,7 @@
 ## Login
 * Given that I am a user, when I login to my account, then my details should be authenticated before the homepage is launched to view my data.
 * Given that I am a user, when I enter incorrect details or do not fill in a detail, I should receive a prompt notifying me that details are missing/incorrect so I can fill them in and correct them.
+- Given that I am a user =, when 
 * Given that I am a user, when I select the “forgot password” option, then I should receive an email link prompting me to set up a new password.
 
 ## Compatibility
