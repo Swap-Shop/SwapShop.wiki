@@ -6,3 +6,9 @@
 * Given that I am a user, when I login to my account, then my details should be authenticated before the homepage is launched to view my data.
 * Given that I am a user, when I enter incorrect details or do not fill in a detail, I should receive a prompt notifying me that details are missing/incorrect so I can fill them in and correct them.
 * Given that I am a user, when I select the “forgot password” option, then I should receive an email link prompting me to set up a new password.
+
+## Compatibility
+* Given that I am a user, when I access the app on an iOS supported device or Android supported device, the end user experience should be comparable to each other.
+
+## Navigation
+* Given that I am user, when I access the bottom nav-bar, then I should be able to move between the home, add and setting pages and be directed to the desired page.
