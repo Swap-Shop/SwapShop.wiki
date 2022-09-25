@@ -1,3 +1,4 @@
+# Sprint 1
 ## Account Management
 * Given that I am a user navigating the signup page, when I create an account, then I should be given the option to fill in my details to create a personal SwapShop application account.
 * Given that I am a user, when setting a password for my account, I should be notified if the password is too short.
@@ -17,3 +18,5 @@
 
 ## Navigation
 * Given that I am user, when I access the bottom nav-bar, then I should be able to move between the home, add and setting pages and be directed to the desired page.
+
+# Sprint 2
