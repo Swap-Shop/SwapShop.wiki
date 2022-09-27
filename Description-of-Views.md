@@ -36,6 +36,9 @@ The Diagram below indicates the interaction of the login component, signup compo
 Sequence Diagram
 * The app captures login, signup, and forgot password credentials and the server sends a request to the firebase then notify the firebase notifies the server of the response which in turn notifies the user on the app
 ![sequence diagram](https://user-images.githubusercontent.com/98707245/187045658-2f29f5ab-4ede-4b39-8908-dd1d25f76fc5.png)
+![profilesequence drawio](https://user-images.githubusercontent.com/85492527/192505489-2cda57af-ee7b-43e6-8305-ab792bff596c.png)
+![sequenceadd drawio](https://user-images.githubusercontent.com/85492527/192505495-90308d3e-68bf-4f0d-9aad-f0d3fcd31132.png)
+![sequencehp drawio](https://user-images.githubusercontent.com/85492527/192505500-3ef251af-d799-4813-8234-0567e436d786.png)
 
 # Physical View
 
@@ -49,6 +52,5 @@ Sequence Diagram
 Use Case Diagram
 * The end users are able to signup, log in, and reset their password
 ![use case diagram](https://user-images.githubusercontent.com/98707245/187045717-67c99e05-462c-40af-94eb-f2dcec239143.png)
-![profilesequence drawio](https://user-images.githubusercontent.com/85492527/192505489-2cda57af-ee7b-43e6-8305-ab792bff596c.png)
-![sequenceadd drawio](https://user-images.githubusercontent.com/85492527/192505495-90308d3e-68bf-4f0d-9aad-f0d3fcd31132.png)
-![sequencehp drawio](https://user-images.githubusercontent.com/85492527/192505500-3ef251af-d799-4813-8234-0567e436d786.png)
+![UseCase drawio](https://user-images.githubusercontent.com/85492527/192505635-d083434d-5ecb-4ea1-8e0d-b149517d9d58.png)
+
