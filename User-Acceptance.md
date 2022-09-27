@@ -22,6 +22,8 @@
 # Sprint 2
 ## Account Management
 * Given that I am a user, I should be able to know how strong or weak my password is.
+* Given that I am a user, when I am entering my password, I should know what elements of the password need to be present.
+* Given that I am user, when I need to logout of the SwapShop application, I should be able to easily logout.
 
 ## Home Page Functionality
 * Given that I am a user, when I access the homepage of the SwapShop application, I should be able to see all the available items that are ready to be swapped.
