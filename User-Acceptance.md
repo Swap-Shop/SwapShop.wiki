@@ -20,3 +20,20 @@
 * Given that I am user, when I access the bottom nav-bar, then I should be able to move between the home, add and setting pages and be directed to the desired page.
 
 # Sprint 2
+## Account Management
+* Given that I am a user, I should be able to know how strong or weak my password is.
+
+## Home Page Functionality
+* Given that I am a user, when I access the homepage of the SwapShop application, I should be able to see all the available items that are ready to be swapped.
+* Given that I am a user, when I access the homepage, I should be able to refine my search using the search bar.
+
+## Add Page
+* Given that I am a user, when I access the add page I should be able to add a product by completing the required fields.
+* Given that I am a user, when I want to put an item up to swap, then I should be able to add the item name.
+* Given that I am a user, when I want to out an item up to swap, then I should be able to add a description of the item.
+* Given that I am a user, when I want to out an item up to swap, then I should be able to see what time it was added.
+* Given that I am a user, when I want to out an item up to swap, then I should be able to have a preview of the item I added.
+
+## Profile/Edit Page
+* Given that I am a user, when I access the profile page, I should be able to adjust various profile elements easily.
+* Given that I am a user, when I access the profile page I should be able to remove posts.
