@@ -49,3 +49,6 @@ Sequence Diagram
 Use Case Diagram
 * The end users are able to signup, log in, and reset their password
 ![use case diagram](https://user-images.githubusercontent.com/98707245/187045717-67c99e05-462c-40af-94eb-f2dcec239143.png)
+![profilesequence drawio](https://user-images.githubusercontent.com/85492527/192505489-2cda57af-ee7b-43e6-8305-ab792bff596c.png)
+![sequenceadd drawio](https://user-images.githubusercontent.com/85492527/192505495-90308d3e-68bf-4f0d-9aad-f0d3fcd31132.png)
+![sequencehp drawio](https://user-images.githubusercontent.com/85492527/192505500-3ef251af-d799-4813-8234-0567e436d786.png)
