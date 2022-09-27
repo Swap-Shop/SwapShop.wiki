@@ -17,9 +17,8 @@ State Diagram
 * Click the forgot password button to send the reset link 
 ![state01](https://user-images.githubusercontent.com/98707245/188969589-03be9460-5f6e-4b7e-b21a-8f28bc94e615.png)
 ![StateDiagram drawio](https://user-images.githubusercontent.com/85492527/192503767-c0ffbf1f-32da-4286-ad94-316f0f1016cf.png)
-
-
-
+![add page drawio](https://user-images.githubusercontent.com/85492527/192504881-0367aedb-0dfd-4403-9326-ad418d23796b.png)
+![profilepage drawio](https://user-images.githubusercontent.com/85492527/192504926-bf643f02-108c-466f-aacf-faa4ba0aedc8.png)
 
 # Development View
 
