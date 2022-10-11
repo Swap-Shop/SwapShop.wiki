@@ -41,12 +41,14 @@
 * Given that I am a user, when I access the profile page I should be able to remove posts.
 
 # Sprint 3
+<!---
 ## Messaging Functionality
 * Given that I am a user, when I see a product I would like to enquire about, I should be able to message the seller of that item to enquire about the item.
 * Given that I am a user, when I message a seller of an item, I should be directed to a new chat thread so that I can message the seller about that item.
 * Given that I am a user, when I open the application, I should be notified which of the sellers messaged back if they had not messaged at original time of initial message.
 * Given that I am a user, when I am messaging a seller, I should be able to easily delineate my messages to them and their messages to me.
 * Given that I am a user, when I send a message, I should be able to ascertain at what time the messages were sent and at what time the messages were received.
+-->
 
 ## Wishlist Feature
 * Given that I am a user, when browsing the marketplace, when I see an item I like, I should be able to add it to my wishlist.
