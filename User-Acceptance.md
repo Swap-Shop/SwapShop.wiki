@@ -47,3 +47,9 @@
 * Given that I am a user, when I open the application, I should be notified which of the sellers messaged back if they had not messaged at original time of initial message.
 * Given that I am a user, when I am messaging a seller, I should be able to easily delineate my messages to them and their messages to me.
 * Given that I am a user, when I send a message, I should be able to ascertain at what time the messages were sent and at what time the messages were received.
+
+## Wishlist Feature
+* Given that I am a user, when browsing the marketplace, when I see an item I like, I should be able to add it to my wishlist.
+* Given that I am a user, I should be able to access my wishlist and see what items are present in the list.
+* Given that I am a user, I should be able to remove items from my wishlist as I please.
+* Given that I am a user, I should be able to see if an item is no longer available in my wishlist.
