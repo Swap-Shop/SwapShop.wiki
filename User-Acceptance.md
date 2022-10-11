@@ -55,3 +55,10 @@
 * Given that I am a user, I should be able to access my wishlist and see what items are present in the list.
 * Given that I am a user, I should be able to remove items from my wishlist as I please.
 * Given that I am a user, I should be able to see if an item is no longer available in my wishlist.
+
+
+
+## Search Bar Functionality
+* Given that I am a user, when I access the search bar of the SwapShop application, I should be able to see all the available items that are ready to be swapped.
+* Given that I am a user, when I access the search bar, I should be able to refine my search using the search bar.
+* Given that I am a user, when I access the search bar, I should be able to click on the suggested results to refine my search.
