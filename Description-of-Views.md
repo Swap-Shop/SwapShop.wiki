@@ -29,6 +29,7 @@ The Diagram below indicates the interaction of the login component, signup compo
 ![hpcomp drawio](https://user-images.githubusercontent.com/85492527/192505099-493738cd-ea6b-4df7-be7a-e122d02f2127.png)
 ![addcomp drawio](https://user-images.githubusercontent.com/85492527/192505122-3328c006-bca3-4f5f-8888-59e4d3f613a4.png)
 ![profilecomp drawio](https://user-images.githubusercontent.com/85492527/192505146-ce67803b-a2a5-4af0-8b46-8a91bd52f115.png)
+![wishlisthome drawio](https://user-images.githubusercontent.com/85492527/195055282-c0285ccc-c4da-4d31-81a7-7dabea77882b.png)
 
 # Process View
 
