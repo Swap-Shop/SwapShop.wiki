@@ -53,4 +53,4 @@ Use Case Diagram
 * The end users are able to signup, log in, and reset their password
 ![use case diagram](https://user-images.githubusercontent.com/98707245/187045717-67c99e05-462c-40af-94eb-f2dcec239143.png)
 ![UseCase drawio](https://user-images.githubusercontent.com/85492527/192505635-d083434d-5ecb-4ea1-8e0d-b149517d9d58.png)
-
+![UseCase3 drawio](https://user-images.githubusercontent.com/85492527/195039694-bf71405e-7ffd-4f9d-a48a-acd30c971796.png)
