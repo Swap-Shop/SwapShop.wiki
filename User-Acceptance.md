@@ -62,3 +62,15 @@
 * Given that I am a user, when I access the search bar of the SwapShop application, I should be able to see all the available items that are ready to be swapped.
 * Given that I am a user, when I access the search bar, I should be able to refine my search using the search bar.
 * Given that I am a user, when I access the search bar, I should be able to click on the suggested results to refine my search.
+
+#Sprint 4
+## Trade Button
+* Given that I am a user, when I am browsing the home page with the available trade-able items, I should be able to see a "Trade" button.
+* Given that I am a user, when I press the trade button, it should initiate a trade between me and the seller for the item that I pressed "Trade" on.
+* Given that I am a user, when a seller is interested in trading with me, I should be able to know if they would like to trade with me for the item.
+* Given that I am a user, when a seller is interested in trading with me, I should be able to know if they would not like to trade with me for the item.
+
+## Accept & Decline
+* Given that I am a user, when I have posted a trade-able item on the SwapShop application, I should be notified when a buyer is interested in trading with me for that item.
+* Given that I am a user, when a buyer is interested in trading with me, I should be able to accept their offer to trade in the application.
+* Given that I am a user, when a buyer is interested in trading with me, I should be able to decline their offer to trade.
