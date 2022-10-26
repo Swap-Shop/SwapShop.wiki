@@ -19,6 +19,8 @@ State Diagram
 ![StateDiagram drawio](https://user-images.githubusercontent.com/85492527/192503767-c0ffbf1f-32da-4286-ad94-316f0f1016cf.png)
 ![add page drawio](https://user-images.githubusercontent.com/85492527/192504881-0367aedb-0dfd-4403-9326-ad418d23796b.png)
 ![profilepage drawio](https://user-images.githubusercontent.com/85492527/192504926-bf643f02-108c-466f-aacf-faa4ba0aedc8.png)
+## Sprint 4 
+![tradebutton drawio](https://user-images.githubusercontent.com/85492527/197948938-f5118580-efff-4512-b4e4-d6a4e61966fe.png)
 
 # Development View
 
