@@ -63,7 +63,7 @@
 * Given that I am a user, when I access the search bar, I should be able to refine my search using the search bar.
 * Given that I am a user, when I access the search bar, I should be able to click on the suggested results to refine my search.
 
-#Sprint 4
+# Sprint 4
 ## Trade Button
 * Given that I am a user, when I am browsing the home page with the available trade-able items, I should be able to see a "Trade" button.
 * Given that I am a user, when I press the trade button, it should initiate a trade between me and the seller for the item that I pressed "Trade" on.
