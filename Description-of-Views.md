@@ -27,7 +27,6 @@ State Diagram
 ***
 Component Diagram
 ***
-------
 The Diagram below indicates the interaction of the login component, signup component, forgot password component, and firebase. Firebase handles all the requests required by components of the automatically
 
 ![component diagram](https://user-images.githubusercontent.com/98707245/187045599-894c2870-e5d0-4c39-81b2-caa00670edf5.png)
