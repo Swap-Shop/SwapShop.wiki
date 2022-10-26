@@ -74,3 +74,7 @@
 * Given that I am a user, when I have posted a trade-able item on the SwapShop application, I should be notified when a buyer is interested in trading with me for that item.
 * Given that I am a user, when a buyer is interested in trading with me, I should be able to accept their offer to trade in the application.
 * Given that I am a user, when a buyer is interested in trading with me, I should be able to decline their offer to trade.
+
+## Picture Views
+* Given that I am a user, when I see an item, I would like to submit a picture of what I would like to trade with the seller.
+* Given that I am a user, when I see an item, I would like to view the picture submitted by the buyer in exchange for my item.
