@@ -19,6 +19,7 @@ State Diagram
 ![StateDiagram drawio](https://user-images.githubusercontent.com/85492527/192503767-c0ffbf1f-32da-4286-ad94-316f0f1016cf.png)
 ![add page drawio](https://user-images.githubusercontent.com/85492527/192504881-0367aedb-0dfd-4403-9326-ad418d23796b.png)
 ![profilepage drawio](https://user-images.githubusercontent.com/85492527/192504926-bf643f02-108c-466f-aacf-faa4ba0aedc8.png)
+------
 ![tradebutton drawio](https://user-images.githubusercontent.com/85492527/197948938-f5118580-efff-4512-b4e4-d6a4e61966fe.png)
 
 # Development View
@@ -30,6 +31,8 @@ The Diagram below indicates the interaction of the login component, signup compo
 ![addcomp drawio](https://user-images.githubusercontent.com/85492527/192505122-3328c006-bca3-4f5f-8888-59e4d3f613a4.png)
 ![profilecomp drawio](https://user-images.githubusercontent.com/85492527/192505146-ce67803b-a2a5-4af0-8b46-8a91bd52f115.png)
 ![wishlisthome drawio](https://user-images.githubusercontent.com/85492527/195055282-c0285ccc-c4da-4d31-81a7-7dabea77882b.png)
+------
+![tradecomp drawio](https://user-images.githubusercontent.com/85492527/197997504-3692e168-5d86-472f-ab4c-ea1c6f4d1258.png)
 
 # Process View
 
