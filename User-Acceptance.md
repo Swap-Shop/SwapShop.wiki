@@ -1,4 +1,3 @@
-# Sprint 1
 ## Account Management
 * Given that I am a user navigating the signup page, when I create an account, then I should be given the option to fill in my details to create a personal SwapShop application account.
 * Given that I am a user, when setting a password for my account, I should be notified if the password is too short.
@@ -19,7 +18,6 @@
 ## Navigation
 * Given that I am user, when I access the bottom nav-bar, then I should be able to move between the home, add and setting pages and be directed to the desired page.
 
-# Sprint 2
 ## Account Management
 * Given that I am a user, I should be able to know how strong or weak my password is.
 * Given that I am a user, when I am entering my password, I should know what elements of the password need to be present.
@@ -40,15 +38,12 @@
 * Given that I am a user, when I access the profile page, I should be able to adjust various profile elements easily.
 * Given that I am a user, when I access the profile page I should be able to remove posts.
 
-# Sprint 3
-<!---
-## Messaging Functionality
+## Messaging/Chat Functionality
 * Given that I am a user, when I see a product I would like to enquire about, I should be able to message the seller of that item to enquire about the item.
 * Given that I am a user, when I message a seller of an item, I should be directed to a new chat thread so that I can message the seller about that item.
 * Given that I am a user, when I open the application, I should be notified which of the sellers messaged back if they had not messaged at original time of initial message.
 * Given that I am a user, when I am messaging a seller, I should be able to easily delineate my messages to them and their messages to me.
 * Given that I am a user, when I send a message, I should be able to ascertain at what time the messages were sent and at what time the messages were received.
--->
 
 ## Wishlist Feature
 * Given that I am a user, when browsing the marketplace, when I see an item I like, I should be able to add it to my wishlist.
@@ -56,14 +51,11 @@
 * Given that I am a user, I should be able to remove items from my wishlist as I please.
 * Given that I am a user, I should be able to see if an item is no longer available in my wishlist.
 
-
-
 ## Search Bar Functionality
 * Given that I am a user, when I access the search bar of the SwapShop application, I should be able to see all the available items that are ready to be swapped.
 * Given that I am a user, when I access the search bar, I should be able to refine my search using the search bar.
 * Given that I am a user, when I access the search bar, I should be able to click on the suggested results to refine my search.
 
-# Sprint 4
 ## Trade Button
 * Given that I am a user, when I am browsing the home page with the available trade-able items, I should be able to see a "Trade" button.
 * Given that I am a user, when I press the trade button, it should initiate a trade between me and the seller for the item that I pressed "Trade" on.
