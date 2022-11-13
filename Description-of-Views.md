@@ -32,7 +32,7 @@ Component Diagram
 ![profilecomp drawio](https://user-images.githubusercontent.com/85492527/192505146-ce67803b-a2a5-4af0-8b46-8a91bd52f115.png)
 ![wishlisthome drawio](https://user-images.githubusercontent.com/85492527/195055282-c0285ccc-c4da-4d31-81a7-7dabea77882b.png)
 ![tradecomp drawio](https://user-images.githubusercontent.com/85492527/197997504-3692e168-5d86-472f-ab4c-ea1c6f4d1258.png)
-
+![chatcompdiagram](https://user-images.githubusercontent.com/85492527/201544214-d61b10fc-1513-4f3b-8475-2a6543a73df1.png)
 
 # Process View
 
