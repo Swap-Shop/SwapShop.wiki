@@ -19,7 +19,6 @@ State Diagram
 ![StateDiagram drawio](https://user-images.githubusercontent.com/85492527/192503767-c0ffbf1f-32da-4286-ad94-316f0f1016cf.png)
 ![add page drawio](https://user-images.githubusercontent.com/85492527/192504881-0367aedb-0dfd-4403-9326-ad418d23796b.png)
 ![profilepage drawio](https://user-images.githubusercontent.com/85492527/192504926-bf643f02-108c-466f-aacf-faa4ba0aedc8.png)
-------
 ![tradebutton drawio](https://user-images.githubusercontent.com/85492527/197948938-f5118580-efff-4512-b4e4-d6a4e61966fe.png)
 
 # Development View
@@ -34,6 +33,7 @@ Component Diagram
 ![wishlisthome drawio](https://user-images.githubusercontent.com/85492527/195055282-c0285ccc-c4da-4d31-81a7-7dabea77882b.png)
 ![tradecomp drawio](https://user-images.githubusercontent.com/85492527/197997504-3692e168-5d86-472f-ab4c-ea1c6f4d1258.png)
 
+
 # Process View
 
 ***
@@ -45,6 +45,8 @@ Sequence Diagram
 ![sequencehp drawio](https://user-images.githubusercontent.com/85492527/192505500-3ef251af-d799-4813-8234-0567e436d786.png)
 ![wishlist drawio](https://user-images.githubusercontent.com/85492527/195052180-1a47569c-cf38-483b-a362-5505c289e501.png)
 ![tradebutseq drawio](https://user-images.githubusercontent.com/85492527/197993092-e87fec9a-5f91-4b40-a52d-b65c88df0c35.png)
+![chatseq drawio](https://user-images.githubusercontent.com/85492527/201537997-a15a4aec-4ff3-40f8-bd9f-c2ecd28b3c92.png)
+
 
 
 # Physical View
