@@ -32,7 +32,6 @@ Component Diagram
 ![addcomp drawio](https://user-images.githubusercontent.com/85492527/192505122-3328c006-bca3-4f5f-8888-59e4d3f613a4.png)
 ![profilecomp drawio](https://user-images.githubusercontent.com/85492527/192505146-ce67803b-a2a5-4af0-8b46-8a91bd52f115.png)
 ![wishlisthome drawio](https://user-images.githubusercontent.com/85492527/195055282-c0285ccc-c4da-4d31-81a7-7dabea77882b.png)
-------
 ![tradecomp drawio](https://user-images.githubusercontent.com/85492527/197997504-3692e168-5d86-472f-ab4c-ea1c6f4d1258.png)
 
 # Process View
@@ -45,8 +44,8 @@ Sequence Diagram
 ![sequenceadd drawio](https://user-images.githubusercontent.com/85492527/192505495-90308d3e-68bf-4f0d-9aad-f0d3fcd31132.png)
 ![sequencehp drawio](https://user-images.githubusercontent.com/85492527/192505500-3ef251af-d799-4813-8234-0567e436d786.png)
 ![wishlist drawio](https://user-images.githubusercontent.com/85492527/195052180-1a47569c-cf38-483b-a362-5505c289e501.png)
-------
 ![tradebutseq drawio](https://user-images.githubusercontent.com/85492527/197993092-e87fec9a-5f91-4b40-a52d-b65c88df0c35.png)
+
 
 # Physical View
 
